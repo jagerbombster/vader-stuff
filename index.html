@@ -63,7 +63,6 @@
       </div>
       <div class="flex flex-col sm:flex-row gap-2">
         <select id="controllerSelect" class="flex-1 min-h-[46px] px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 text-sm sm:text-base font-semibold text-slate-900 cursor-pointer"></select>
-        <button type="button" id="btnAddController" class="min-h-[46px] px-3 rounded-xl border border-blue-200 bg-blue-50 text-blue-700 text-xs font-semibold hover:bg-blue-100">+ Controller</button>
       </div>
     </section>
 
@@ -136,7 +135,7 @@
 
   <footer class="bg-white border-t border-slate-200 mt-8">
     <div class="max-w-4xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-1 text-xs text-slate-500">
-      <span>Changes are stored on this device. <span id="offlineReady" role="status">Preparing offline access…</span></span>
+      <span>For educational use only. Confirm with appropriate manual. <span id="offlineReady" role="status">Preparing offline access…</span></span>
       <span id="footerStatus">Ready</span>
     </div>
   </footer>
@@ -3911,7 +3910,6 @@
       }
 
       // Data management actions
-      document.getElementById('btnAddController').addEventListener('click', openControllerModal);
       document.getElementById('btnAddFault').addEventListener('click', () => openFaultModal(getCurrentController()));
       document.getElementById('btnAddAdj').addEventListener('click', () => openAdjModal(getCurrentController()));
 
