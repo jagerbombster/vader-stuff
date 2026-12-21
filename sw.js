@@ -1,6 +1,6 @@
 /* Cache the complete application shell. Never touch the lookup's localStorage. */
 const PREFIX = 'controller-fault-lookup-pwa-' + self.registration.scope + '-';
-const CACHE = PREFIX + '0d313e5c54ea8f5b';
+const CACHE = PREFIX + '3a418e3d39b1c9a4';
 const ASSETS = [
   './index.html', './app.css', './pwa.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png'
